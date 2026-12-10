@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+node_modules/
+target/
+.hangar/
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/

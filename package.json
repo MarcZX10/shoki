@@ -1,0 +1,22 @@
+{
+  "name": "shoki",
+  "version": "0.1.0",
+  "description": "A Gemini terminal agent with local workspace tools",
+  "type": "module",
+  "bin": {
+    "shoki": "./bin/shoki.js"
+  },
+  "scripts": {
+    "start": "node bin/shoki.js",
+    "build": "node --check bin/shoki.js && node --check src/cli.js && node --check src/agent.js && node --check src/tools.js && node --check src/ui.js && node --check src/tui.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "dotenv": "^17.2.3",
+    "ink": "^8.0.0",
+    "react": "^19.3.1"
+  }
+}
